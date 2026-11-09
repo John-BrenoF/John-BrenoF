@@ -1,7 +1,5 @@
  **E-mail:** johnbrenosf7@proton.me
- 
- **Website:** [john-brenof.github.io/johnbreno-f](https://john-brenof.github.io/johnbreno-f/)
- 
+  
  **Foco Atual:** Aprendizado aprofundado em Rust.
  
  ### Tecnologias e Ferramentas
