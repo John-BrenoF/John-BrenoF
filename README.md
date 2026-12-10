@@ -1,6 +1,4 @@
  **E-mail:** johnbrenosf7@proton.me
-  
- **Foco Atual:** Aprendizado aprofundado em Rust.
  
  ### Tecnologias e Ferramentas
  
