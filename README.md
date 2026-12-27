@@ -1,4 +1,4 @@
-<img src="https://i.pinimg.com/736x/73/c1/a1/73c1a18d1aafa25db8d1f3ce46becc40.jpg" width="50%" alt="Banner" />
+<img src="https://i.pinimg.com/736x/16/fe/d5/16fed53e5d84e6fa0919df15d9381177.jpg" width="50%" alt="Banner" />
 
 # John Breno
 
