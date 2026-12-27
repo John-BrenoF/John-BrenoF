@@ -1,11 +1,13 @@
- **E-mail:** johnbrenosf7@proton.me
- 
- ### Tecnologias e Ferramentas
- 
- **Linguagens:** Python, JavaScript, TypeScript, C++, Rust, Ruby, Assembly ( meu foco é python )
- 
- **Frontend:** HTML, CSS, Vue, React, Nuxt, Tailwind
- 
- **Ferramental:** Git, GitHub, Linux
+# John Breno
 
-<br clear="left"/>
+Desenvolvedor focado em Python e Linux.
+
+E-mail: johnbrenosf7@proton.me
+
+### Stack
+
+Linguagens: Python (foco), Rust, C++, JavaScript, TypeScript, Ruby, Assembly<br>
+Frontend: Vue, Nuxt, React, Tailwind, HTML, CSS<br>
+Ambiente: Linux, Git, GitHub
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=John-BrenoF&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=b3b3b3)
