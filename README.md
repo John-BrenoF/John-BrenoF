@@ -13,7 +13,3 @@ E-mail: johnbrenosf7@proton.me
 Linguagens: Python (foco), Rust, C++, JavaScript, TypeScript, Ruby, Assembly  
 Frontend: Vue, Nuxt, React, Tailwind, HTML, CSS  
 Ambiente: Linux, Git, GitHub
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=John-BrenoF&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=b3b3b3" alt="Top Langs" />
-</p>
