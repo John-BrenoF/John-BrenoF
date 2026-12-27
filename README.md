@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/736x/16/fe/d5/16fed53e5d84e6fa0919df15d9381177.jpg" width="50%" alt="Banner" />
+  <img src="https://i.pinimg.com/736x/16/fe/d5/16fed53e5d84e6fa0919df15d9381177.jpg" width="80%" alt="Banner" />
 </p>
 
 # John Breno
