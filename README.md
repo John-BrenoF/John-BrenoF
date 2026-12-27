@@ -1,6 +1,6 @@
 # John Breno
 
-Desenvolvedor focado em Python e Linux.
+Desenvolvedor de software
 
 E-mail: johnbrenosf7@proton.me
 
